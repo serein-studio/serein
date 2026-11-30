@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "par_operateur": [
     {
       "operateur": "KAVE",
@@ -8,6 +8,11 @@
     },
     {
       "operateur": "QWLK",
+      "signalements": 2,
+      "tranches_distinctes": 2
+    },
+    {
+      "operateur": "YAAT",
       "signalements": 1,
       "tranches_distinctes": 1
     }
