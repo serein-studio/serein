@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "par_operateur": [
     {
       "operateur": "QWLK",
-      "signalements": 3,
-      "tranches_distinctes": 3
+      "signalements": 8,
+      "tranches_distinctes": 7
     },
     {
       "operateur": "KAVE",
