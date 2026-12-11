@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "par_operateur": [
     {
       "operateur": "QWLK",
@@ -13,6 +13,11 @@
     },
     {
       "operateur": "YAAT",
+      "signalements": 1,
+      "tranches_distinctes": 1
+    },
+    {
+      "operateur": "FLCA",
       "signalements": 1,
       "tranches_distinctes": 1
     }
